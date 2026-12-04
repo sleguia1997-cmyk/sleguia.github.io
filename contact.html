@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Vincenzo's World for original fine art acquisitions, studio inquiries, and custom commissions including portraits, landscapes, and abstract works.">
+    <meta name="description" content="Contact Vincenzo's World for original fine art acquisitions, studio visits in Falls Church, VA, and custom portrait, landscape, or abstract painting commissions.">
+    <meta name="keywords" content="contact Vincenzo's World, custom painting commissions, portrait commissions, landscape commissions, abstract commissions, buy original art, Falls Church VA art studio">
     <title>Vincenzo's World :: Contact</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,6 +30,7 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="gallery.html">Online Gallery</a></li>
                 <li><a href="biography.html">Artist Biography</a></li>
+                <li><a href="exhibitions.html">Exhibitions</a></li>
                 <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
         </nav>
@@ -67,27 +69,41 @@
                 </tr>
             </table>
 
-            <h3>Send an Inquiry</h3>
-            <p>Required fields are marked with an asterisk *.</p>
+            <section class="inquiry-panel">
+                <h3>Send an Inquiry</h3>
+                <p class="form-intro">Required fields are marked with an asterisk *.</p>
 
-            <form method="post" action="https://webdevbasics.net/scripts/pacific.php">
-                <label for="myName">*Full Name:</label>
-                <input type="text" id="myName" name="myName" required>
+                <form method="post" action="https://webdevbasics.net/scripts/pacific.php">
+                    <div class="form-row">
+                        <label for="myName">*Full Name:</label>
+                        <input type="text" id="myName" name="myName" required>
+                    </div>
 
-                <label for="myEmail">*E-mail:</label>
-                <input type="email" id="myEmail" name="myEmail" required>
+                    <div class="form-row">
+                        <label for="myEmail">*E-mail:</label>
+                        <input type="email" id="myEmail" name="myEmail" required>
+                    </div>
 
-                <label for="myPhone">Phone Number:</label>
-                <input type="tel" id="myPhone" name="myPhone" maxlength="12">
+                    <div class="form-row">
+                        <label for="myPhone">Phone Number:</label>
+                        <input type="tel" id="myPhone" name="myPhone" maxlength="12">
+                    </div>
 
-                <label for="mySubject">*Subject:</label>
-                <input type="text" id="mySubject" name="mySubject" required>
+                    <div class="form-row">
+                        <label for="mySubject">*Subject:</label>
+                        <input type="text" id="mySubject" name="mySubject" required>
+                    </div>
 
-                <label for="myComments">*Message:</label>
-                <textarea id="myComments" name="myComments" rows="3" cols="35" required></textarea>
+                    <div class="form-row">
+                        <label for="myComments">*Message:</label>
+                        <textarea id="myComments" name="myComments" rows="4" cols="35" required></textarea>
+                    </div>
 
-                <input type="submit" value="Submit">
-            </form>
+                    <div class="form-actions">
+                        <input type="submit" value="Submit" class="btn">
+                    </div>
+                </form>
+            </section>
 
             <div id="contact">
                 <span class="artist-name">Vincenzo's World</span><br>
@@ -101,15 +117,15 @@
                 <a href="index.html">Home</a> |
                 <a href="gallery.html">Online Gallery</a> |
                 <a href="biography.html">Artist Biography</a> |
+                <a href="exhibitions.html">Exhibitions</a> |
                 <a href="contact.html">Contact</a>
             </div>
             <p class="footer-contact">
                 Email: <a href="mailto:contact@vincenzosworld.com">contact@vincenzosworld.com</a> | Studio Location: Falls Church, VA
             </p>
             <div class="social-links">
-                <a href="#">Instagram</a> &nbsp;
-                <a href="#">Facebook</a> &nbsp;
-                <a href="#">Pinterest</a>
+                <a href="https://www.instagram.com/vincenzoleguia/" target="_blank" rel="noopener noreferrer">Instagram</a> &nbsp;|&nbsp;
+                <a href="https://www.facebook.com/vinceleguiacourand/" target="_blank" rel="noopener noreferrer">Facebook</a>
             </div>
             <p class="copyright">Copyright &copy; 2026 Vincenzo's World. All Rights Reserved.</p>
         </footer>
